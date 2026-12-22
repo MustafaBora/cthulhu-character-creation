@@ -36,3 +36,5 @@ build/
 
 ### Local secrets ###
 .env
+.neon
+node_modules/

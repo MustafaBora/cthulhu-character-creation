@@ -6,3 +6,7 @@ target
 node_modules
 Dockerfile
 render.yaml
+
+.env
+.env.*
+.neon
