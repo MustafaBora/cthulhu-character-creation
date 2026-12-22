@@ -1,5 +1,7 @@
 package com.bora.d100.dto;
 
+import com.fasterxml.jackson.annotation.JsonSetter;
+import com.fasterxml.jackson.annotation.Nulls;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -151,5 +153,6 @@ public class PlayerDTO {
     private int Other3;
     
     // Status
+    @JsonSetter(nulls = Nulls.AS_EMPTY)
     private boolean readonly;
 }
